@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Security
+- Actualiza Zod a 4.6.7 para corregir GHSA-mrhx-c7xc-m3w5 en la dependencia de ejecución.
+
 ## [0.2.7] - 2026-11-16
 
 ### Fixed
